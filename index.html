@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creamiod | Artisan Premium Ice Cream</title>
+    <meta name="description" content="Experience the ultimate indulgence with Creamiod's artisan crafted ice cream. Pure ingredients, limited batches, unparalleled flavor.">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Icons -->
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- 1. Navbar -->
+    <nav>
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <iconify-icon icon="lucide:ice-cream" style="color: var(--accent-gold); font-size: 24px;"></iconify-icon>
+                <span>THE ICE GOLA</span>
+            </a>
+            <div class="nav-links">
+                <a href="#about">Our Story</a>
+                <a href="#flavors">Live Tawa Menu</a>
+                <a href="#faq">FAQ</a>
+                <a href="#newsletter">Bulk Orders</a>
+            </div>
+            <a href="#flavors" class="btn btn-secondary" style="padding: 10px 24px;">Order Now</a>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <canvas id="hero-canvas"></canvas>
+        </div>
+        <div class="container hero-content">
+            <h1 class="reveal">The Magic of <span class="gold-gradient-text">Live Tawa</span></h1>
+            <p class="reveal">Experience the artistry of fresh, hand-crafted ice cream made right before your eyes. From Neeladri Nagar to your heart.</p>
+            <div class="btn-group reveal" style="display: flex; gap: var(--space-2);">
+                <a href="#flavors" class="btn btn-primary">See the Menu</a>
+                <a href="#about" class="btn btn-secondary">Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee-container">
+        <div class="marquee-content">
+            <span class="marquee-item"><iconify-icon icon="ph:star-fill"></iconify-icon> Live Tawa Preparation</span>
+            <span class="marquee-item"><iconify-icon icon="ph:star-fill"></iconify-icon> Belgian Chocolate Specialists</span>
+            <span class="marquee-item"><iconify-icon icon="ph:star-fill"></iconify-icon> 100% Vegetarian</span>
+            <span class="marquee-item"><iconify-icon icon="ph:star-fill"></iconify-icon> Neeladri Nagar's Finest</span>
+            <span class="marquee-item"><iconify-icon icon="ph:star-fill"></iconify-icon> Bulk Orders Welcome</span>
+            <!-- Duplicate for seamless loop -->
+            <span class="marquee-item"><iconify-icon icon="ph:star-fill"></iconify-icon> Live Tawa Preparation</span>
+            <span class="marquee-item"><iconify-icon icon="ph:star-fill"></iconify-icon> Belgian Chocolate Specialists</span>
+        </div>
+    </div>
+
+    <!-- 3. Craftsmanship -->
+    <section class="section-padding" id="features">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: var(--space-8);">
+                <h2 style="font-size: 3rem; margin-bottom: var(--space-2);">The Art of the <span class="gold-gradient-text">Perfect Scoop</span></h2>
+                <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">We believe ice cream is more than a dessert—it's a masterpiece of texture and taste.</p>
+            </div>
+            
+            <div class="flavor-grid">
+                <div class="reveal" style="text-align: center; padding: var(--space-4); border-radius: 20px; background: var(--bg-secondary);">
+                    <iconify-icon icon="ph:leaf" style="font-size: 48px; color: var(--accent-gold); margin-bottom: 20px;"></iconify-icon>
+                    <h3>Pure Ingredients</h3>
+                    <p style="color: var(--text-secondary); margin-top: 10px;">Sourced from small-scale organic farms to ensure the highest quality cream and flavors.</p>
+                </div>
+                <div class="reveal" style="text-align: center; padding: var(--space-4); border-radius: 20px; background: var(--bg-secondary);">
+                    <iconify-icon icon="ph:hand-heart" style="font-size: 48px; color: var(--accent-gold); margin-bottom: 20px;"></iconify-icon>
+                    <h3>Hand Churned</h3>
+                    <p style="color: var(--text-secondary); margin-top: 10px;">Our small-batch process ensures a velvet-like texture that melts perfectly on the tongue.</p>
+                </div>
+                <div class="reveal" style="text-align: center; padding: var(--space-4); border-radius: 20px; background: var(--bg-secondary);">
+                    <iconify-icon icon="ph:flask" style="font-size: 48px; color: var(--accent-gold); margin-bottom: 20px;"></iconify-icon>
+                    <h3>Zero Additives</h3>
+                    <p style="color: var(--text-secondary); margin-top: 10px;">No artificial preservatives or synthetic flavors. Just nature's finest ingredients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. About / Story -->
+    <section class="section-padding glass" id="about" style="margin: 0 var(--space-3); border-radius: 40px;">
+        <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-8); align-items: center;">
+            <div class="reveal">
+                <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&q=80&w=800" alt="Live Tawa Ice Cream" style="width: 100%; border-radius: 30px; box-shadow: 0 20px 40px rgba(0,0,0,0.5);" loading="lazy">
+            </div>
+            <div class="reveal">
+                <h2 style="font-size: 2.5rem; margin-bottom: var(--space-3);">Serving Happiness in <span class="gold-gradient-text">Electronic City</span></h2>
+                <p style="color: var(--text-secondary); margin-bottom: var(--space-4);">Located in the heart of Neeladri Nagar, The Ice Gola brings the excitement of live Tawa ice cream and thick decadent shakes to your neighborhood. Every creation is a performance of flavor and freshness.</p>
+                <ul style="list-style: none; color: var(--text-primary); display: grid; gap: 10px;">
+                    <li><iconify-icon icon="ph:check-circle-fill" style="color: var(--accent-gold);"></iconify-icon> Pure vegetarian ingredients</li>
+                    <li><iconify-icon icon="ph:check-circle-fill" style="color: var(--accent-gold);"></iconify-icon> Famous Belgian Chocolate Shakes</li>
+                    <li><iconify-icon icon="ph:check-circle-fill" style="color: var(--accent-gold);"></iconify-icon> Live Tawa performance</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Product / Flavors Showcase -->
+    <section class="section-padding" id="flavors">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: var(--space-8);">
+                <h2 style="font-size: 3rem;">Tawa & <span class="gold-gradient-text">Shake Specialities</span></h2>
+                <p style="color: var(--text-secondary);">Our customers' all-time favorites.</p>
+            </div>
+            
+            <div class="flavor-grid">
+                <div class="flavor-card reveal">
+                    <div class="flavor-img">
+                        <img src="images/flavor_chocolate.png" alt="Belgian Chocolate Thick Shake" loading="lazy">
+                    </div>
+                    <div class="flavor-info glass">
+                        <h3>Belgian Chocolate Shake</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">Rich, indulgent, and a true fan favorite. Pure chocolate bliss.</p>
+                        <a href="#" class="btn btn-secondary" style="margin-top: 15px; padding: 8px 20px;">Taste ₹180</a>
+                    </div>
+                </div>
+                
+                <div class="flavor-card reveal">
+                    <div class="flavor-img">
+                        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&q=80&w=800" alt="Triple Chocolate Waffle" loading="lazy">
+                    </div>
+                    <div class="flavor-info glass">
+                        <h3>Triple Chocolate Waffle</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">Red velvet base with milk, dark, and white chocolate drizzle.</p>
+                        <a href="#" class="btn btn-secondary" style="margin-top: 15px; padding: 8px 20px;">Taste ₹160</a>
+                    </div>
+                </div>
+                
+                <div class="flavor-card reveal">
+                    <div class="flavor-img">
+                        <img src="https://images.unsplash.com/photo-1549395156-e0c1fe6fc7a5?auto=format&fit=crop&q=80&w=800" alt="Live Mango Tawa" loading="lazy">
+                    </div>
+                    <div class="flavor-info glass">
+                        <h3>Mango Tawa Special</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">Fresh mango pulp churned live on the Tawa for ultimate creaminess.</p>
+                        <a href="#" class="btn btn-secondary" style="margin-top: 15px; padding: 8px 20px;">Taste ₹140</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6 & 7. Social Proof & Stats -->
+    <section class="section-padding" style="background: var(--bg-secondary);">
+        <div class="container" style="display: flex; justify-content: space-around; text-align: center; flex-wrap: wrap; gap: var(--space-4);">
+            <div class="reveal">
+                <h4 style="font-size: 3rem;" class="gold-gradient-text">50k+</h4>
+                <p style="color: var(--text-secondary); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.1em;">Happy Cravings</p>
+            </div>
+            <div class="reveal">
+                <h4 style="font-size: 3rem;" class="gold-gradient-text">4.9/5</h4>
+                <p style="color: var(--text-secondary); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.1em;">Customer Rating</p>
+            </div>
+            <div class="reveal">
+                <h4 style="font-size: 3rem;" class="gold-gradient-text">12</h4>
+                <p style="color: var(--text-secondary); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.1em;">Artisan Awards</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Testimonials -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="flavor-grid">
+                <div class="glass reveal" style="padding: var(--space-4); border-radius: 24px;">
+                    <iconify-icon icon="ph:quotes-fill" style="color: var(--accent-gold); font-size: 32px;"></iconify-icon>
+                    <p style="margin: 20px 0; font-style: italic;">"The Belgian Chocolate Shake is a true indulgence. Easily the best thick shake in Electronic City!"</p>
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 40px; height: 40px; border-radius: 50%; background: #333;"></div>
+                        <div>
+                            <strong>Anjali S.</strong>
+                            <p style="font-size: 0.8rem; color: var(--text-secondary);">Local Guide</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass reveal" style="padding: var(--space-4); border-radius: 24px;">
+                    <iconify-icon icon="ph:quotes-fill" style="color: var(--accent-gold); font-size: 32px;"></iconify-icon>
+                    <p style="margin: 20px 0; font-style: italic;">"Watching them make the live Tawa ice cream is so satisfying, and the taste is incredibly fresh."</p>
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 40px; height: 40px; border-radius: 50%; background: #333;"></div>
+                        <div>
+                            <strong>Rohan M.</strong>
+                            <p style="font-size: 0.8rem; color: var(--text-secondary);">Regular Customer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FAQ -->
+    <section class="section-padding" id="faq">
+        <div class="container" style="max-width: 800px;">
+            <h2 style="text-align: center; margin-bottom: var(--space-6);">Common <span class="gold-gradient-text">Inquiries</span></h2>
+            
+            <div class="faq-item reveal">
+                <button class="faq-header">
+                    Do you take bulk orders for events?
+                    <iconify-icon icon="ph:plus"></iconify-icon>
+                </button>
+                <div class="faq-content">
+                    <p>Yes, we specialize in bulk orders for parties, corporate events, and celebrations. Contact us at +91 99728 51791 for custom catering.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item reveal">
+                <button class="faq-header">
+                    What is Live Tawa Ice Cream?
+                    <iconify-icon icon="ph:plus"></iconify-icon>
+                </button>
+                <div class="faq-content">
+                    <p>It's a unique method where fresh milk and ingredients are poured onto a freezing cold plate (Tawa) and hand-churned into delicious rolls right in front of you.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <button class="faq-header">
+                    Are your ice creams 100% vegetarian?
+                    <iconify-icon icon="ph:plus"></iconify-icon>
+                </button>
+                <div class="faq-content">
+                    <p>Yes! Every item on our menu, including our waffles and shakes, is 100% vegetarian-friendly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. CTA Banner -->
+    <section class="section-padding reveal">
+        <div class="container">
+            <div class="glass" style="padding: var(--space-8); border-radius: 40px; text-align: center; position: relative; overflow: hidden; background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), transparent);">
+                <h2 style="font-size: 3.5rem; margin-bottom: var(--space-2);">Planning an <span class="gold-gradient-text">Event?</span></h2>
+                <p style="margin-bottom: var(--space-5); color: var(--text-secondary);">Bring the Live Tawa magic to your next party. Limited dates available for corporate catering.</p>
+                <a href="tel:+919972851791" class="btn btn-primary" style="padding: 18px 48px; font-size: 1.1rem;">Call for Bulk Orders</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Newsletter -->
+    <section class="section-padding" id="newsletter">
+        <div class="container" style="text-align: center;">
+            <div class="reveal">
+                <h3>Stay in the <span class="gold-gradient-text">Sweet Loop</span></h3>
+                <p style="color: var(--text-secondary); margin-bottom: var(--space-4);">Get notified about our new seasonal flavors and exclusive local offers.</p>
+                <form style="max-width: 500px; margin: 0 auto; display: flex; gap: 10px;">
+                    <input type="email" placeholder="Your email address" style="flex: 1; padding: 15px 25px; border-radius: 100px; background: var(--bg-secondary); border: 1px solid var(--glass-border); color: white; outline: none;">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <a href="#" class="logo" style="margin-bottom: var(--space-3);">
+                    <span>THE ICE GOLA</span>
+                </a>
+                <p style="color: var(--text-secondary); font-size: 0.9rem;">Neeladri Nagar's favorite destination for live Tawa ice cream and thick gourmet shakes. Quality in every scoop.</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 20px;">Explore</h4>
+                <ul style="list-style: none; display: grid; gap: 10px; font-size: 0.9rem;">
+                    <li><a href="#flavors" style="color: var(--text-secondary); text-decoration: none;">Menu</a></li>
+                    <li><a href="#about" style="color: var(--text-secondary); text-decoration: none;">Our Story</a></li>
+                    <li><a href="#faq" style="color: var(--text-secondary); text-decoration: none;">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 20px;">Location</h4>
+                <ul style="list-style: none; display: grid; gap: 10px; font-size: 0.9rem;">
+                    <li style="color: var(--text-secondary);">Rasya Food Court, Neeladri Nagar</li>
+                    <li style="color: var(--text-secondary);">Electronic City Phase 1, Bangalore</li>
+                    <li style="color: var(--text-secondary);">+91 99728 51791</li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 20px;">Social</h4>
+                <div style="display: flex; gap: 20px;">
+                    <a href="#" style="color: var(--text-secondary); font-size: 24px;"><iconify-icon icon="ph:instagram-logo"></iconify-icon></a>
+                    <a href="#" style="color: var(--text-secondary); font-size: 24px;"><iconify-icon icon="ph:facebook-logo"></iconify-icon></a>
+                    <a href="#" style="color: var(--text-secondary); font-size: 24px;"><iconify-icon icon="ph:tiktok-logo"></iconify-icon></a>
+                </div>
+            </div>
+        </div>
+        <div class="container" style="margin-top: var(--space-6); text-align: center; font-size: 0.8rem; color: #444;">
+            <p>&copy; 2026 Creamiod Artisan Ice Cream. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
